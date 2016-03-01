@@ -4,6 +4,3 @@ Wikiには学ぶ過程で知ったTIPSなどをまとめておく.
 
 - 開発環境TIPS
 - rebar3のTIPS
-- relxのTIPS
-- 便利なtool
-- テスト
